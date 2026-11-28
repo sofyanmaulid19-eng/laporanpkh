@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- 👇 TAMBAHAN: Mencegah mesin pencari mengindeks halaman ini 👇 -->
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  
+  <title>Internal Web Apps Hub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #e0e5ec;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+      color: #4a5568;
+    }
+
+    /* ===== Header ===== */
+    header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    header h1 {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 700;
+      color: #2d3748;
+      letter-spacing: -0.5px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1rem;
+      font-weight: 300;
+      color: #718096;
+    }
+
+    /* ===== Grid Container ===== */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 40px;
+      width: 100%;
+      max-width: 1000px;
+      justify-items: center;
+    }
+
+    /* ===== Neumorphism Card ===== */
+    .card {
+      width: 100%;
+      max-width: 300px;
+      padding: 40px 25px;
+      border-radius: 30px;
+      background: #e0e5ec;
+      box-shadow: 9px 9px 16px #a3b1c6, -9px -9px 16px #ffffff;
+      text-align: center;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 12px 12px 20px #a3b1c6, -12px -12px 20px #ffffff;
+    }
+
+    .card:active {
+      box-shadow: inset 6px 6px 12px #a3b1c6, inset -6px -6px 12px #ffffff;
+      transform: translateY(0);
+    }
+
+    /* ===== Icon Circle ===== */
+    .icon {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      background: #e0e5ec;
+      box-shadow: 5px 5px 12px #a3b1c6, -5px -5px 12px #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.2rem;
+    }
+
+    .card h2 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #2d3748;
+    }
+
+    .card p {
+      font-size: 0.85rem;
+      font-weight: 300;
+      color: #718096;
+      line-height: 1.5;
+    }
+
+    /* ===== Neumorph Button ===== */
+    .btn {
+      margin-top: 8px;
+      padding: 12px 28px;
+      border: none;
+      border-radius: 50px;
+      background: #e0e5ec;
+      box-shadow: 4px 4px 10px #a3b1c6, -4px -4px 10px #ffffff;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #4a5568;
+      letter-spacing: 0.5px;
+      transition: all 0.25s ease;
+    }
+
+    .card:hover .btn {
+      color: #2b6cb0;
+      box-shadow: inset 4px 4px 10px #a3b1c6, inset -4px -4px 10px #ffffff;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      margin-top: 60px;
+      font-size: 0.8rem;
+      color: #a0aec0;
+      text-align: center;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 480px) {
+      .grid {
+        gap: 30px;
+      }
+      .card {
+        padding: 30px 20px;
+      }
+      .icon {
+        width: 75px;
+        height: 75px;
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Internal Web Apps</h1>
+    <p>Khusus Pengguna Internal</p>
+  </header>
+
+  <main class="grid">
+
+    <!-- Card 1: Penyaluran -->
+    <a class="card" href="https://script.google.com/macros/s/AKfycbxC41zeAvjQoryW1seFuxyeK1b_5w9bqQU1fi3a6_caQzhczCeeaTbsFz2PtxCfvQo/exec" target="_blank" rel="noopener">
+      <div class="icon">📦</div>
+      <h2>Penyaluran</h2>
+      <p>Akses aplikasi penyaluran data & distribusi.</p>
+      <button class="btn">Buka Aplikasi →</button>
+    </a>
+
+    <!-- Card 2: Verkom -->
+    <a class="card" href="https://script.google.com/macros/s/AKfycbzlXVuYgGPdSzqiCtRGAR658pxKkhrIBhIg78gWn1zq_H5kIT4bAtw6ua5vkw3TckbW/exec" target="_blank" rel="noopener">
+      <div class="icon">✅</div>
+      <h2>Verkom</h2>
+      <p>Verifikasi & komunikasi data secara terpusat.</p>
+      <button class="btn">Buka Aplikasi →</button>
+    </a>
+
+    <!-- Card 3: Pendataan -->
+    <a class="card" href="https://script.google.com/macros/s/AKfycbxhVmhY0VdNJgfkIV-NzXdHV6kjuf8w4nqkaoXndrB329cNJzamtfjN9iIhC3YON154/exec" target="_blank" rel="noopener">
+      <div class="icon">📝</div>
+      <h2>Pendataan</h2>
+      <p>Input & kelola data secara cepat dan mudah.</p>
+      <button class="btn">Buka Aplikasi →</button>
+    </a>
+
+  </main>
+
+  <footer>
+    © 2025 Internal Web Apps — Restricted Access
+  </footer>
+
+</body>
+</html>
